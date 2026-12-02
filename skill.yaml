@@ -1,0 +1,5 @@
+name: github_repo_seo
+title: GitHub Repo SEO
+description: Audit a local GitHub repository folder offline before pushing — repo name, description, topics and README — and apply ready-to-paste fixes until the discoverability score is clean.
+category: Work and knowledge
+include_in_prompt: false
